@@ -1,9 +1,10 @@
 # Capstone Assignment – Mini-Courier Planner (Sem-3)
 
-Rahul (2501350043) - DAA
-
-Course: Design & Analysis of Algorithms (ETCCDA302)
-Instructor: Anjali Pal
+**Kashvi Kohli (2501201034)**  
+**Programme:** BCA Hons. (AI & DS), Semester III  
+**Course:** Design & Analysis of Algorithms (ETCCDA302)  
+**Submitted to:** Ruchika Bhakhar  
+Course Instructor / Faculty, Dept. of Computer Science & Applications  
 
 Report (PDF) : [DAA_Capstone_Report.pdf](DAA_Capstone_Report.pdf)
 
